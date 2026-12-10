@@ -4,7 +4,7 @@ Personal brand for Thanh Hoang (Hoàng Hải Thanh), data engineer. Tone: modern
 
 ## The mark
 
-The H's right stroke is also the stem of the T, so the two letters share one line, like two pipelines meeting at a join. The T's bar is the only coloured stroke.
+An H whose left stroke and crossbar are drawn in teal, so they read as a T lying on its side inside the H. The two letters share one shape, like two pipelines meeting at a join. The right stroke stays in the ink colour.
 
 | File | Use |
 | --- | --- |
@@ -17,7 +17,7 @@ The H's right stroke is also the stem of the T, so the two letters share one lin
 Rules:
 - Keep clear space around the tile of at least a quarter of its width.
 - Smallest size: 16px for the tile, 20px for the bare mark.
-- Don't recolour the stems, add shadows or outlines, or stretch the mark. Only the T bar takes the teal.
+- Don't recolour the stems, add shadows or outlines, or stretch the mark. Only the left stroke and crossbar (the lying T) take the teal.
 - Lockup: mark + "Thanh Hoang" in Space Grotesk 700, gap about 40% of the mark height.
 
 ## Colour
@@ -25,7 +25,7 @@ Rules:
 | Token | Hex | Role |
 | --- | --- | --- |
 | Deep line | `#0B1B2B` | Primary ink, logo tile, dark-mode background |
-| Junction teal | `#19C2B0` | Brand accent: T bar, highlights on dark |
+| Junction teal | `#19C2B0` | Brand accent: the lying T in the mark, highlights on dark |
 | Teal ink | `#0B7F74` | Teal for text and links on light backgrounds (AA contrast) |
 | Mist | `#F4F7F9` | Light-mode background |
 | Slate | `#5A6B7D` | Secondary text |
